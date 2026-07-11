@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Robert Doyle Painting">
+  <rect width="64" height="64" rx="16" fill="#111111"/>
+  <path d="M18 20h19.5c6.1 0 10.5 4 10.5 9.8 0 4.1-2.2 7.2-5.7 8.7L49 50H39.4l-5.8-10.1H27V50h-9V20Zm9 7.4v5.8h9.4c1.9 0 3.1-1.2 3.1-2.9 0-1.8-1.2-2.9-3.1-2.9H27Z" fill="#f4f1ea"/>
+  <path d="M16 15h32" stroke="#b18b39" stroke-width="3" stroke-linecap="round"/>
+</svg>

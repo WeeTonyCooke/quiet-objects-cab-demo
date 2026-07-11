@@ -1,0 +1,74 @@
+{
+  "name": "Quay Cars",
+  "tagline": "Pre-booked · Fixed price · No app",
+  "taglineShort": "Send your date and destination on WhatsApp. Seán replies with a fixed price — no meter, no surprises.",
+  "place": "Dublin City, Co. Dublin & surrounding areas",
+  "phone": "+353 87 555 0198",
+  "email": "book@quaycars.example",
+  "whatsapp": "https://wa.me/353875550198",
+  "whatsappMessage": "Hi Seán — I'd like to book a run. Date: \nFrom: \nTo: ",
+  "hero": {
+    "eyebrow": "Pre-booked taxi",
+    "pitch": "Message your date and destination. Get a fixed price back. Same driver every time — no app to download."
+  },
+  "runs": {
+    "eyebrow": "Kinds of run",
+    "title": "Airport, commute, or further afield.",
+    "intro": "Every trip starts the same way: one WhatsApp message, one clear price before you travel.",
+    "types": [
+      {
+        "id": "airport",
+        "name": "Airport",
+        "description": "Early flights, late arrivals, luggage in the boot. Fixed price agreed before you leave home."
+      },
+      {
+        "id": "further",
+        "name": "Further afield",
+        "description": "Wicklow, Meath, the midlands — day trips, family visits, and connections outside the city."
+      },
+      {
+        "id": "commuters",
+        "name": "Weekly commuters",
+        "description": "Same run, same time, week after week. Office parks, campuses, regular appointments."
+      }
+    ]
+  },
+  "packages": {
+    "eyebrow": "Commuter packages",
+    "title": "Book ahead, save a little.",
+    "intro": "Pre-pay a block of rides for regular commutes. One WhatsApp thread, one driver.",
+    "note": "Example pricing for a typical Dublin commute — Seán will quote your exact route.",
+    "tiers": [
+      {
+        "rides": 4,
+        "perRide": 48,
+        "monthly": 192,
+        "note": "Good for occasional weeks in the office"
+      },
+      {
+        "rides": 8,
+        "perRide": 45,
+        "monthly": 360,
+        "note": "Our most popular commuter block",
+        "featured": true
+      },
+      {
+        "rides": 12,
+        "perRide": 42,
+        "monthly": 504,
+        "note": "Full-time commuters, best per-ride rate"
+      }
+    ]
+  },
+  "driver": {
+    "name": "Seán",
+    "eyebrow": "Who's driving",
+    "title": "Same driver, every time.",
+    "body": "Twenty years behind the wheel in Dublin. You message Seán directly — no dispatch, no rotating drivers, no app to install.",
+    "detail": "Licensed, insured, and based in the city. The person who quotes your run is the person who picks you up."
+  },
+  "credit": {
+    "label": "A Quiet Objects template",
+    "url": "https://quietobjects.ie"
+  }
+}

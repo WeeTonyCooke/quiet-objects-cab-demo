@@ -1,0 +1,43 @@
+:root {
+  /* Cool quay night field — distinct from painter's crisp white/sage */
+  --bg-base: #f3f5f8;
+  --bg-surface: #ffffff;
+  --bg-muted: #e6ebf1;
+  --bg-muted-soft: #eef1f5;
+  --bg-image-wash: #d7dee8;
+  --bg-inverse: #0c1522;
+
+  --text-primary: #0c1522;
+  --text-secondary: rgba(12, 21, 34, 0.68);
+  --text-muted: rgba(12, 21, 34, 0.56);
+  --text-soft: rgba(12, 21, 34, 0.45);
+  --text-inverse: #ffffff;
+  --text-inverse-muted: rgba(255, 255, 255, 0.68);
+
+  /* Hero accent — deep quay blue, not painter black/gold */
+  --hero-accent: #1a4f8c;
+  --hero-accent-soft: rgba(26, 79, 140, 0.12);
+
+  --whatsapp: #25d366;
+  --whatsapp-deep: #20bd5a;
+
+  --border-subtle: rgba(12, 21, 34, 0.06);
+  --border-medium: rgba(12, 21, 34, 0.1);
+  --border-inverse: rgba(255, 255, 255, 0.18);
+
+  --radius-card: 2rem;
+  --radius-card-large: 2.2rem;
+  --radius-pill: 9999px;
+
+  --container-mobile: 34rem;
+  --container-desktop: 72rem;
+  --space-page-x: 1.5rem;
+  --space-section-y: 5rem;
+  --space-card: 1.75rem;
+
+  --shadow-soft: 0 10px 30px rgba(12, 21, 34, 0.05);
+  --shadow-lift: 0 24px 60px rgba(12, 21, 34, 0.1);
+
+  --tracking-tight: -0.06em;
+  --tracking-label: 0.28em;
+}
