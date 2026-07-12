@@ -34,7 +34,7 @@ export default function FAQ() {
       <div className="mx-auto max-w-[46rem]">
         <SectionLabel>Common questions</SectionLabel>
 
-        <h2 className="mt-2 text-[2.4rem] font-medium leading-[0.98] tracking-[-0.06em] text-[var(--hero-accent)] lg:text-[3rem]">
+        <h2 className="mt-2 text-[2.4rem] font-medium leading-[0.98] tracking-[-0.06em] text-[var(--text-primary)] lg:text-[3rem]">
           Things people ask.
         </h2>
 

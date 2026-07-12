@@ -10,12 +10,12 @@ export default function WhatsAppButton({
       href={whatsappHref()}
       target="_blank"
       rel="noopener noreferrer"
-      className="flex w-full items-center justify-center gap-2.5 rounded-full bg-[#25D366] px-5 py-4 text-sm font-semibold tracking-[-0.01em] text-white shadow-[0_8px_20px_rgba(37,211,102,0.28)] transition hover:bg-[#20bd5a] active:scale-[0.98]"
+      className="flex w-full items-center justify-center gap-3 rounded-[4px] border-[1.5px] border-[var(--hero-accent)] bg-[var(--hero-accent)] px-5 py-4 text-sm font-semibold tracking-[0.04em] text-[var(--bg-base)] transition duration-150 hover:-translate-y-0.5 hover:border-[var(--text-primary)] hover:bg-[var(--whatsapp)] hover:text-white active:scale-[0.98]"
     >
       <svg
         xmlns="http://www.w3.org/2000/svg"
-        width="20"
-        height="20"
+        width="18"
+        height="18"
         viewBox="0 0 24 24"
         fill="currentColor"
         aria-hidden="true"

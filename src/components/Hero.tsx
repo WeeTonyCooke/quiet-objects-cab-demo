@@ -6,13 +6,13 @@ import PhoneLink from "./ui/PhoneLink";
 export default function Hero() {
   return (
     <section id="hero" className="relative flex min-h-[88svh] flex-col overflow-hidden border-b border-black/5 bg-[var(--bg-base)] px-6 pb-10 pt-6 lg:min-h-[760px] lg:px-10 lg:py-10">
-      <div className="absolute inset-0 bg-[linear-gradient(to_bottom,#ffffff_0%,rgba(243,245,248,0.9)_38%,transparent_70%)]" />
+      <div className="absolute inset-0 bg-[linear-gradient(to_bottom,#f7f3e8_0%,rgba(241,236,222,0.9)_38%,transparent_70%)]" />
 
       <header className="relative z-10 flex items-start justify-between">
         <div className="leading-tight">
           <SectionLabel>{driver.trade}</SectionLabel>
 
-          <p className="mt-1 text-[17px] font-medium tracking-[-0.03em] text-[var(--hero-accent)]">
+          <p className="mt-1 text-[17px] font-medium tracking-[-0.03em] text-[var(--text-primary)]">
             {driver.name}
           </p>
         </div>
@@ -28,10 +28,10 @@ export default function Hero() {
         <div className="order-2 lg:order-1">
           <SectionLabel>Pre-booked · Fixed price · No app</SectionLabel>
 
-          <h1 className="mt-4 max-w-sm text-[3.35rem] font-medium leading-[0.9] tracking-[-0.06em] text-[var(--hero-accent)] lg:max-w-xl lg:text-[4.8rem]">
+          <h1 className="mt-4 max-w-sm text-[3.35rem] font-medium leading-[0.9] tracking-[-0.06em] text-[var(--text-primary)] lg:max-w-xl lg:text-[4.8rem]">
             Dublin Airport.
             <br />
-            Sorted.
+            <span className="font-normal italic text-[var(--hero-accent)]">Sorted.</span>
           </h1>
 
           <p className="mt-6 max-w-[30rem] text-base leading-7 text-black/72 lg:text-lg lg:leading-8">
@@ -54,7 +54,7 @@ export default function Hero() {
           </div>
 
           <div className="mt-10 space-y-3 lg:max-w-sm">
-            <WhatsAppButton>Message Seán on WhatsApp</WhatsAppButton>
+            <WhatsAppButton>Message Seán</WhatsAppButton>
 
             <p className="text-center text-sm text-black/50">
               Usually replies within the hour.

@@ -25,7 +25,7 @@ export default function BookFlow() {
       <div className="mx-auto max-w-[46rem]">
         <SectionLabel>Book by WhatsApp</SectionLabel>
 
-        <h2 className="mt-2 max-w-[24rem] text-[3rem] font-medium leading-[0.92] tracking-[-0.07em] text-[var(--hero-accent)] lg:max-w-[34rem] lg:text-[4.5rem]">
+        <h2 className="mt-2 max-w-[24rem] text-[3rem] font-medium leading-[0.92] tracking-[-0.07em] text-[var(--text-primary)] lg:max-w-[34rem] lg:text-[4.5rem]">
           Message the run.
           <br />
           Get a price back.
@@ -42,7 +42,7 @@ export default function BookFlow() {
               key={step.number}
               className="grid grid-cols-[3.5rem_1fr] gap-6 py-6 lg:grid-cols-[4.5rem_1fr]"
             >
-              <div className="pt-[0.35rem] text-[11px] tracking-[0.22em] text-[var(--hero-accent)]/45">
+              <div className="pt-[0.35rem] text-[11px] tracking-[0.22em] text-[var(--text-primary)]/45">
                 {step.number}
               </div>
 

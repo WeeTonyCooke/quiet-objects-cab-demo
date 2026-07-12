@@ -11,7 +11,7 @@ function RunCard({ item }: { item: RunItem }) {
       />
 
       <div className="p-5">
-        <p className="text-[10px] uppercase tracking-[0.22em] text-[var(--hero-accent)]/55">
+        <p className="text-[10px] uppercase tracking-[0.22em] text-[var(--text-primary)]/55">
           {item.category}
         </p>
 
@@ -35,7 +35,7 @@ export default function RunsGallery() {
       <div className="mx-auto max-w-[60rem]">
         <div className="mb-5">
           <SectionLabel>On the road</SectionLabel>
-          <h2 className="mt-2 text-[2.4rem] font-medium leading-[0.98] tracking-[-0.06em] text-[var(--hero-accent)]">
+          <h2 className="mt-2 text-[2.4rem] font-medium leading-[0.98] tracking-[-0.06em] text-[var(--text-primary)]">
             Recent runs.
           </h2>
         </div>
