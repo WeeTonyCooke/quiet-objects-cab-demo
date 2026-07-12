@@ -1,10 +1,6 @@
 export type Driver = {
   name: string
   trade: string
-  area: string
-  shortArea: string
-  serviceAreas: string[]
-  trustSignals: string[]
   phoneDisplay: string
   phoneHref: string
   whatsapp: string
@@ -14,31 +10,24 @@ export type Driver = {
 export const driver: Driver = {
   name: 'Seán',
   trade: 'Quay Cars',
-  area: 'Dublin City, Co. Dublin, and surrounding areas',
-  shortArea: 'Dublin',
-  serviceAreas: ['Dublin City', 'Co. Dublin', 'Airport', 'Further afield'],
-  trustSignals: [
-    'Same driver every time',
-    'Fixed price before you travel',
-    'No app',
-    'Flights tracked',
-  ],
   phoneDisplay: '+353 87 555 0198',
   phoneHref: '+353875550198',
   whatsapp: '353875550198',
 }
 
 export const whatsappMessage = encodeURIComponent(
-  `Hi Seán, I'd like to book a run.
-
-Date:
-From:
-To:
-Flight / notes:
-
-`,
+  `Hi Seán, I'd like to book a run for [date] [from] → [to]`,
 )
 
-export function whatsappHref() {
-  return `https://wa.me/${driver.whatsapp}?text=${whatsappMessage}`
+export function whatsappHref(message?: string) {
+  const text = message ?? whatsappMessage
+  return `https://wa.me/${driver.whatsapp}?text=${text}`
+}
+
+export function packageWhatsappHref(rides: number) {
+  return whatsappHref(
+    encodeURIComponent(
+      `Hi Seán, I'd like the ${rides}-ride package. Start date: [date]`,
+    ),
+  )
 }

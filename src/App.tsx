@@ -1,24 +1,23 @@
-import Hero from "./components/Hero";
-import BookFlow from "./components/BookFlow";
-import ServicesList from "./components/ServicesList";
-import FAQ from "./components/FAQ";
-import RunsGallery from "./components/RunsGallery";
-import StickyCTA from "./components/StickyCTA";
+import ShopFront from './components/ShopFront'
+import Hero from './components/Hero'
+import Services from './components/Services'
+import Packages from './components/Packages'
+import Who from './components/Who'
+import Footer from './components/Footer'
+import StickyCTA from './components/StickyCTA'
 
 export default function App() {
   return (
     <>
-      <main className="min-h-screen bg-[var(--bg-base)] text-[var(--text-primary)] font-sans tracking-[-0.02em]">
-        <div className="lg:mx-auto lg:max-w-[72rem]">
-          <Hero />
-          <BookFlow />
-          <ServicesList />
-          <FAQ />
-          <RunsGallery />
-        </div>
+      <ShopFront />
+      <main>
+        <Hero />
+        <Services />
+        <Packages />
+        <Who />
       </main>
-
+      <Footer />
       <StickyCTA />
     </>
-  );
+  )
 }

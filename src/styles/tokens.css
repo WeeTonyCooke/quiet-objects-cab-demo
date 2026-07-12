@@ -1,44 +1,7 @@
+/* Legacy aliases — shopfront.css is the source of truth */
 :root {
-  /* Chalk paper field — Bro's Cabs family */
-  --bg-base: #f1ecde;
-  --bg-surface: #f7f3e8;
-  --bg-muted: #e6dfc9;
-  --bg-muted-soft: #ebe5d4;
-  --bg-image-wash: #e1dfc5;
-  --bg-inverse: #15171a;
-
-  --text-primary: #15171a;
-  --text-secondary: rgba(21, 23, 26, 0.72);
-  --text-muted: rgba(21, 23, 26, 0.56);
-  --text-soft: rgba(21, 23, 26, 0.45);
-  --text-inverse: #f1ecde;
-  --text-inverse-muted: rgba(241, 236, 222, 0.68);
-
-  /* Easy-on-the-eye forest green for Sorted + default CTA */
-  --hero-accent: #1b3a2c;
-  --hero-accent-soft: rgba(27, 58, 44, 0.1);
-
+  --bg-base: var(--paper);
+  --text-primary: var(--ink);
+  --hero-accent: var(--green);
   --whatsapp: #25d366;
-  --whatsapp-deep: #20bd5a;
-
-  --border-subtle: rgba(21, 23, 26, 0.08);
-  --border-medium: rgba(21, 23, 26, 0.12);
-  --border-inverse: rgba(255, 255, 255, 0.18);
-
-  --radius-card: 2rem;
-  --radius-card-large: 2.2rem;
-  --radius-pill: 9999px;
-  --radius-cta: 4px;
-
-  --container-mobile: 34rem;
-  --container-desktop: 72rem;
-  --space-page-x: 1.5rem;
-  --space-section-y: 5rem;
-  --space-card: 1.75rem;
-
-  --shadow-soft: 0 10px 30px rgba(21, 23, 26, 0.05);
-  --shadow-lift: 0 24px 60px rgba(21, 23, 26, 0.1);
-
-  --tracking-tight: -0.06em;
-  --tracking-label: 0.28em;
 }
